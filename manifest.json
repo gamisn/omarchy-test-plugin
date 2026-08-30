@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "gamisn.test-plugin",
+  "name": "Test Plugin",
+  "version": "1.0.0",
+  "author": "gamisn",
+  "description": "A harmless test widget for trying plugin install and remove flows. Safe to add and remove any time.",
+  "license": "MIT",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Test Plugin",
+    "description": "Harmless test bar widget for trying installs and removals",
+    "category": "System",
+    "allowMultiple": false
+  }
+}
